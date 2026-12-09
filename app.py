@@ -141,7 +141,7 @@ st.write("Consulte as condições climáticas de uma cidade.")
 # Campo para pesquisar a cidade
 cidade = st.text_input(
     "Digite o nome da cidade",
-    placeholder="Ex: Belo Horizonte"
+    placeholder="digite o nome da cidade"
 )
 
 # Executa as consultas quando o botão é pressionado
